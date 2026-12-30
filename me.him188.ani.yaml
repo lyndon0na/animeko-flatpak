@@ -94,13 +94,13 @@ modules:
       # Retrieved by flatpak on the user's machine, at install and at every
       # update: flatpak-builder never downloads it, it only records the entry in
       # the app metadata. sha256 and size are the published upstream asset
-      # (open-ani/animeko v6.4.1, 342665720 bytes). Bumping upstream means
+      # (open-ani/animeko v6.5.1, 350751224 bytes). Bumping upstream means
       # editing url, sha256 and size here - nothing else in this manifest.
       - type: extra-data
         filename: ani.appimage
-        url: https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1-linux-x86_64.appimage
-        sha256: fadd9a59c391d51b5be925afd32080316951f0306b724da8c4d2e1e21ad4c647
-        size: 342665720
+        url: https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-linux-x86_64.appimage
+        sha256: 177bf57b2bb84cd8defae7872123acdd1c5437735f45ddf506c0a7ff2c086936
+        size: 350751224
         only-arches:
           - x86_64
       - type: file
